@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-11)
+## Unreleased (2026-12-11)
 
 <section class="features">
 
@@ -28,6 +28,11 @@
 
 <details>
 
+-   [`5e2cdeb`](https://github.com/stdlib-js/stdlib/commit/5e2cdeb41e3c67a161fdb60578362d4e04dd3db9) - **docs:** update examples [(#17327)](https://github.com/stdlib-js/stdlib/pull/17327) _(by stdlib-bot)_
+-   [`74e0a94`](https://github.com/stdlib-js/stdlib/commit/74e0a94aeafcaf582a93aaca2c41c30a06c5013a) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/float64/cosqi` [(#17101)](https://github.com/stdlib-js/stdlib/pull/17101) _(by Philipp Burckhardt)_
+-   [`09b6379`](https://github.com/stdlib-js/stdlib/commit/09b6379bf0a69151da3fe4757e08ee911dd4e1a1) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/float64/rfftf` [(#17179)](https://github.com/stdlib-js/stdlib/pull/17179) _(by Philipp Burckhardt)_
+-   [`80ddbc2`](https://github.com/stdlib-js/stdlib/commit/80ddbc2b1c913065ccc825d27b49b5a1287b1f9a) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/float64/rffti` [(#17180)](https://github.com/stdlib-js/stdlib/pull/17180) _(by Philipp Burckhardt)_
+-   [`3d56867`](https://github.com/stdlib-js/stdlib/commit/3d56867d6cb1f4f12a65db5b6c9e027e83633bfb) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/float64/sinqi` [(#17231)](https://github.com/stdlib-js/stdlib/pull/17231) _(by Philipp Burckhardt)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`b148910`](https://github.com/stdlib-js/stdlib/commit/b1489107d073efb157547f41a2ea54406acae91a) - **feat:** add `fft/base/fftpack/ndarray/float64/sinqi` [(#14284)](https://github.com/stdlib-js/stdlib/pull/14284) _(by Gunj Joshi)_
 -   [`8e0799e`](https://github.com/stdlib-js/stdlib/commit/8e0799ea1f7bb35806f5b3b15da7a02677b7bc0d) - **feat:** update `fft/base/fftpack/ndarray/float64` TypeScript declarations [(#15582)](https://github.com/stdlib-js/stdlib/pull/15582) _(by stdlib-bot)_
